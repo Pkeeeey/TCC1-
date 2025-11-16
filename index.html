@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libris Digital – Leitura sem Distrações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Libris</div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#clube">Clube</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button id="toggleDark">🌙</button>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Libris Digital</h1>
+        <p>Leitura limpa. Design minimalista. Foco total.</p>
+    </section>
+
+    <section id="catalogo" class="container">
+        <h2 class="section-title">Catálogo em Destaque</h2>
+
+        <div class="catalogo-grid">
+            <div class="card">
+                <img src="https://picsum.photos/300/400?random=1">
+                <h3>Dom Casmurro</h3>
+                <p>Machado de Assis</p>
+                <p class="preco">R$ 29,90</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/300/400?random=2">
+                <h3>Grande Sertão: Veredas</h3>
+                <p>Guimarães Rosa</p>
+                <p class="preco">R$ 45,50</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/300/400?random=3">
+                <h3>Capitães da Areia</h3>
+                <p>Jorge Amado</p>
+                <p class="preco">R$ 35,00</p>
+                <button>Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="clube" class="container clube">
+        <h2 class="section-title">Clube de Leitura</h2>
+        <div style="text-align: center;">
+            <a href="#contato">Participar</a>
+        </div>
+        <p style="text-align: center; margin-top: 25px;">
+            Participe do clube e compartilhe sua experiência com outros leitores.
+        </p>
+    </section>
+
+    <section id="sobre" class="container sobre">
+        <h2 class="section-title">Sobre a Libris</h2>
+        <p>
+            A Libris Digital é uma plataforma projetada para leitura focada,
+            reduzindo estímulos e distrações. Inspirada no design minimalista
+            do Medium, a experiência foi pensada para maximizar a clareza e
+            o conforto visual.
+        </p>
+    </section>
+
+    <section id="contato" class="container contato">
+        <h2 class="section-title">Fale Conosco</h2>
+
+        <form>
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 Libris Digital – Minimalismo e Foco  
+    </footer>
+
+<script>
+const toggle = document.getElementById("toggleDark");
+toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+});
+</script>
+
+</body>
+</html>
